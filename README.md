@@ -1,4 +1,4 @@
-# 王东威 · Dongwei Wang
+
 
 [![Build and deploy Hugo site](https://github.com/dwdyy/dwdyy.github.io/actions/workflows/hugo.yaml/badge.svg)](https://github.com/dwdyy/dwdyy.github.io/actions/workflows/hugo.yaml)
 
@@ -11,8 +11,6 @@
 - `content/_index.md`：个人介绍正文。
 - `hugo.toml`：网站信息、导航、数学公式配置。
 - `themes/minimal-light/assets/css/resume.css`：本地排版、配色和打印样式。
-
-奖项按本人提供的简历录入。项目源代码链接和 PDF 简历可在准备好后添加；当前没有占位链接。页面不展示头像或手机号。
 
 ## 本地预览与发布
 
